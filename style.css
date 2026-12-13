@@ -21,11 +21,11 @@
 }
 .logo
 {
-    background-image: url(amzon.jpg);
+    background-image: url('Pics/Amazon_logo.jpg');
     background-size: cover;
     height: 50px;
     width: 100px;
-    border-radius: 50%;
+    /* border-radius: 50%; */
 }
 
 .border
@@ -164,7 +164,7 @@ span
 /*hero-section*/
 .hero-section
 {
-    background-image: url(hero.jpg);
+    background-image: url('Pics/heroSec.jpg');
     height: 400px;
     background-size: cover;
     display: flex;
