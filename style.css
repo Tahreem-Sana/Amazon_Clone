@@ -1,18 +1,22 @@
 *{
     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
     font-family: Arial, Helvetica, sans-serif;
-    border: border-box;
 }
 
-.navbar
-{
-    height: 60px;
+.navbar {
+    min-height: 60px;
+    width: 100%;
     background-color: #0f1111;
     color: white;
-    display:flex;
+    display: flex;
     align-items: center;
     justify-content: space-evenly;
+    padding: 5px 10px;
+    gap: 8px;
 }
+
 
 .nav-bar
 {
@@ -63,12 +67,13 @@
 .nav-search
 {
     display: flex;
-    background-color:goldenrod;
-    width: 640px;
+    background-color: goldenrod;
+    flex: 1;
+    min-width: 0;
+    max-width: 640px;
     height: 40px;
     border-radius: 4px;
     margin-left: 5px;
-    justify-content: space-evenly;
 }
 
 .search-select
@@ -82,7 +87,8 @@
 
 .search-input
 {
-    width: 100%;
+    flex: 1;
+    min-width: 0;
     font-size: 1rem;
     border: none;
 }
@@ -127,7 +133,7 @@ span
 
 .nav-cart
 {
-    font-size: 0.85ram;
+    font-size: 0.85rem;
     font-weight: 700;
 }
 
