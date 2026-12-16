@@ -22,6 +22,7 @@
 {
     height: 50px;
     width: 100px;
+    flex-shrink: 0;
 }
 .logo
 {
@@ -74,6 +75,16 @@
     height: 40px;
     border-radius: 4px;
     margin-left: 5px;
+}
+
+.nav-address {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.nav-signin, .nav-return {
+    flex-shrink: 0;
+    white-space: nowrap;
 }
 
 .search-select
@@ -135,6 +146,8 @@ span
 {
     font-size: 0.85rem;
     font-weight: 700;
+    flex-shrink: 0;
+    white-space: nowrap;
 }
 
 /*panel*/
