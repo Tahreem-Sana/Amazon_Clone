@@ -1,4 +1,4 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -18,14 +18,13 @@
 }
 
 
-.nav-bar
-{
+.nav-bar {
     height: 50px;
     width: 100px;
     flex-shrink: 0;
 }
-.logo
-{
+
+.logo {
     background-image: url('Pics/Amazon_logo.jpg');
     background-size: cover;
     height: 50px;
@@ -33,40 +32,34 @@
     /* border-radius: 50%; */
 }
 
-.border
-{
+.border {
     border: 2px solid transparent;
 }
 
-.border:hover
-{
+.border:hover {
     border: 2px solid white;
 }
 
 /*box 2*/
-.add1
-{
+.add1 {
     font-size: 0.85rem;
     color: #cccccc;
     margin-left: 15px;
 }
 
-.add2
-{
+.add2 {
     font-size: 1rem;
     margin-left: 5px;
 }
 
-.add-icon
-{
+.add-icon {
     display: flex;
     align-items: center;
 }
 
 /*box 3*/
 
-.nav-search
-{
+.nav-search {
     display: flex;
     background-color: goldenrod;
     flex: 1;
@@ -82,13 +75,13 @@
     white-space: nowrap;
 }
 
-.nav-signin, .nav-return {
+.nav-signin,
+.nav-return {
     flex-shrink: 0;
     white-space: nowrap;
 }
 
-.search-select
-{
+.search-select {
     background-color: #f3f3f3;
     width: 50px;
     text-align: center;
@@ -96,16 +89,14 @@
     border-bottom-left-radius: 4px;
 }
 
-.search-input
-{
+.search-input {
     flex: 1;
     min-width: 0;
     font-size: 1rem;
     border: none;
 }
 
-.search-icon
-{
+.search-icon {
     width: 45px;
     display: flex;
     justify-content: center;
@@ -116,20 +107,17 @@
     color: #0f1111;
 }
 
-.nav-search:hover
-{
+.nav-search:hover {
     border: 2px solid orange;
 }
 
 /*box 4*/
 
-span
-{
+span {
     font-size: 0.7rem;
 }
 
-.nav-second
-{
+.nav-second {
     font-size: 0.85rem;
     font-weight: 700;
 }
@@ -137,13 +125,11 @@ span
 
 /*box 5*/
 
-.nav-cart i
-{
+.nav-cart i {
     font-size: 25px;
 }
 
-.nav-cart
-{
+.nav-cart {
     font-size: 0.85rem;
     font-weight: 700;
     flex-shrink: 0;
@@ -151,8 +137,7 @@ span
 }
 
 /*panel*/
-.panel
-{
+.panel {
     height: 40px;
     background-color: #222525;
     color: rgb(244, 242, 242);
@@ -161,28 +146,62 @@ span
     justify-content: space-evenly;
 }
 
-.options p
-{
+.options p {
     display: inline;
     margin-left: 20px;
 }
 
-.options
-{
+.options {
     width: 70%;
     font-size: 0.85rem;
-    
+
 }
 
-.deals
-{
+.deals {
     font-size: 0.9rem;
     font-weight: 700;
 }
 
+@media (max-width: 900px) {
+
+    .navbar {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 8px 12px;
+        gap: 8px;
+    }
+
+    .nav-search {
+        order: 1;
+        flex: 1 1 100%;
+        max-width: none;
+        margin: 5px 0 0;
+    }
+
+    .panel {
+        height: auto;
+        min-height: 40px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 8px 12px;
+        gap: 12px;
+    }
+
+    .options {
+        order: 1;
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .options p {
+        margin-left: 0;
+    }
+}
+
 /*hero-section*/
-.hero-section
-{
+.hero-section {
     background-image: url('Pics/heroSec.jpg');
     height: 400px;
     background-size: cover;
@@ -192,8 +211,7 @@ span
     align-items: flex-end;
 }
 
-.msg
-{
+.msg {
     background-color: white;
     color: black;
     height: 40px;
@@ -205,24 +223,21 @@ span
     margin-bottom: 10px;
 }
 
-.msg a
-{
+.msg a {
     margin-left: 10px;
     color: blue;
 }
 
 
 /*shop section*/
-.shop
-{
+.shop {
     display: flex;
     flex-wrap: wrap;
     justify-content: space-evenly;
     background-color: rgb(195, 235, 195);
 }
 
-.box
-{
+.box {
     /* border: 2px solid black; */
     height: 500px;
     width: 23%;
@@ -231,38 +246,33 @@ span
     margin-top: 15px;
 }
 
-.image
-{
+.image {
     height: 400px;
     background-size: cover;
     margin-top: 1rem;
     margin-bottom: 1rem;
 }
 
-.box-content
-{
+.box-content {
     margin-left: 1rem;
     margin-right: 1rem;
 }
 
-p
-{
+p {
     margin-top: 10px;
 }
 
-.box-content p
-{
+.box-content p {
     color: blue;
 }
 
 /*footer*/
 
-footer
-{
+footer {
     margin-top: 15px;
 }
-.p1
-{
+
+.p1 {
     background-color: #818c8e;
     color: white;
     height: 50px;
@@ -272,8 +282,7 @@ footer
     font-size: 1rem;
 }
 
-.p2
-{
+.p2 {
     height: 300px;
     background-color: #37474a;
     color: white;
@@ -281,21 +290,18 @@ footer
     justify-content: space-evenly;
 }
 
-ul
-{
+ul {
     margin-top: 10px;
 }
 
-.p2 a
-{
+.p2 a {
     color: #dddddd;
     display: block;
     font-size: 0.85rem;
     margin-top: 10px;
 }
 
-.p3
-{
+.p3 {
     height: 70px;
     background-color: #818c8e;
     color: white;
@@ -305,8 +311,7 @@ ul
     align-items: center;
 }
 
-.logo
-{
+.logo {
     background-image: url(amzon.jpg);
     background-size: cover;
     height: 50px;
@@ -314,23 +319,20 @@ ul
     border-radius: 50%;
 }
 
-.p4
-{
+.p4 {
     height: 80px;
     background-color: #283132;
     color: white;
 }
 
-.pages
-{
+.pages {
     font-size: 0.7rem;
     text-align: center;
-    padding-top: 25px ;
+    padding-top: 25px;
 }
 
-.copywrite
-{
-    padding-top: 2px ;
+.copywrite {
+    padding-top: 2px;
     font-size: 0.7rem;
     text-align: center;
 }
