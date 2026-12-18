@@ -200,6 +200,49 @@ span {
     }
 }
 
+@media (max-width: 600px) {
+
+    .navbar {
+        display: grid;
+        grid-template-columns: 100px minmax(0, 1fr) auto;
+        grid-template-areas:
+            "logo address cart"
+            "search search search"
+            "signin return return";
+        gap: 12px 8px;
+        padding: 10px 12px;
+    }
+
+    .nav-bar {
+        grid-area: logo;
+    }
+
+    .nav-address {
+        grid-area: address;
+        min-width: 0;
+    }
+
+    .nav-search {
+        grid-area: search;
+        width: 100%;
+        max-width: none;
+        margin: 0;
+    }
+
+    .nav-signin {
+        grid-area: signin;
+    }
+
+    .nav-return {
+        grid-area: return;
+        justify-self: start;
+    }
+
+    .nav-cart {
+        grid-area: cart;
+    }
+}
+
 /*hero-section*/
 .hero-section {
     background-image: url('Pics/heroSec.jpg');
