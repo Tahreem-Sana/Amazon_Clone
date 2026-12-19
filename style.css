@@ -248,7 +248,8 @@ span {
         gap: 12px;
     }
 
-    .all,.deals {
+    .all,
+    .deals {
         font-size: 0.8rem;
     }
 
@@ -262,6 +263,34 @@ span {
 
     .options p {
         margin: 0;
+    }
+
+    .hero-section {
+        height: 260px;
+        background-size: cover;
+        background-position: center;
+
+        .msg {
+            width: calc(100% - 24px);
+            height: auto;
+            min-height: 40px;
+            padding: 10px 12px;
+            margin-bottom: 10px;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            text-align: center;
+            font-size: 0.75rem;
+        }
+
+        .msg p {
+            margin: 0;
+        }
+
+        .msg a {
+            margin-left: 0;
+        }
     }
 }
 
