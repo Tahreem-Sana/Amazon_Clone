@@ -241,7 +241,30 @@ span {
     .nav-cart {
         grid-area: cart;
     }
+
+    .panel {
+        height: auto;
+        padding: 10px 12px;
+        gap: 12px;
+    }
+
+    .all,.deals {
+        font-size: 0.8rem;
+    }
+
+    .options {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 14px;
+        font-size: 0.8rem;
+    }
+
+    .options p {
+        margin: 0;
+    }
 }
+
 
 /*hero-section*/
 .hero-section {
