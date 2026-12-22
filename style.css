@@ -1,3 +1,4 @@
+
 * {
     margin: 0;
     padding: 0;
@@ -17,7 +18,6 @@
     gap: 8px;
 }
 
-
 .nav-bar {
     height: 50px;
     width: 100px;
@@ -29,7 +29,6 @@
     background-size: cover;
     height: 50px;
     width: 100px;
-    /* border-radius: 50%; */
 }
 
 .border {
@@ -40,7 +39,6 @@
     border: 2px solid white;
 }
 
-/*box 2*/
 .add1 {
     font-size: 0.85rem;
     color: #cccccc;
@@ -56,8 +54,6 @@
     display: flex;
     align-items: center;
 }
-
-/*box 3*/
 
 .nav-search {
     display: flex;
@@ -111,8 +107,6 @@
     border: 2px solid orange;
 }
 
-/*box 4*/
-
 span {
     font-size: 0.7rem;
 }
@@ -121,9 +115,6 @@ span {
     font-size: 0.85rem;
     font-weight: 700;
 }
-
-
-/*box 5*/
 
 .nav-cart i {
     font-size: 25px;
@@ -136,7 +127,6 @@ span {
     white-space: nowrap;
 }
 
-/*panel*/
 .panel {
     height: 40px;
     background-color: #222525;
@@ -154,12 +144,193 @@ span {
 .options {
     width: 70%;
     font-size: 0.85rem;
-
 }
 
 .deals {
     font-size: 0.9rem;
     font-weight: 700;
+}
+
+.hero-section {
+    background-image: url('Pics/heroSec.jpg');
+    height: 400px;
+    background-size: cover;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.msg {
+    background-color: white;
+    color: black;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    font-size: 0.85rem;
+    width: 80%;
+    margin-bottom: 10px;
+}
+
+.msg a {
+    margin-left: 10px;
+    color: blue;
+}
+
+.shop {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-color: rgb(195, 235, 195);
+}
+
+.box {
+    height: 500px;
+    width: 23%;
+    background-color: #f3f3f3;
+    padding: 20px 0px 15px;
+    margin-top: 15px;
+}
+
+.image {
+    height: 400px;
+    background-size: cover;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.box-content {
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+p {
+    margin-top: 10px;
+}
+
+.box-content p {
+    color: blue;
+}
+
+footer {
+    margin-top: 15px;
+}
+
+.p1 {
+    background-color: #818c8e;
+    color: white;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+}
+
+.p2 {
+    height: 300px;
+    background-color: #37474a;
+    color: white;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+ul {
+    margin-top: 10px;
+}
+
+.p2 a {
+    color: #dddddd;
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 10px;
+}
+
+.p3 {
+    height: 70px;
+    background-color: #818c8e;
+    color: white;
+    border: 0.5px solid white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.p3 .logo {
+    background-image: url('amzon.jpg');
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+    border-radius: 50%;
+}
+
+.p4 {
+    height: 80px;
+    background-color: #283132;
+    color: white;
+}
+
+.pages {
+    font-size: 0.7rem;
+    text-align: center;
+    padding-top: 25px;
+}
+
+.copywrite {
+    padding-top: 2px;
+    font-size: 0.7rem;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+
+    .navbar {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 8px 12px;
+        gap: 8px;
+    }
+
+    .nav-search {
+        order: 1;
+        flex: 1 1 100%;
+        max-width: none;
+        margin: 5px 0 0;
+    }
+
+    .panel {
+        height: auto;
+        min-height: 40px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        padding: 8px 12px;
+        gap: 12px;
+    }
+
+    .options {
+        order: 1;
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .options p {
+        margin-left: 0;
+    }
+
+    .shop {
+        padding: 10px;
+        gap: 15px;
+    }
+
+    .box {
+        width: 45%;
+        height: auto;
+    }
+
+    .image {
+        height: 280px;
+    }
 }
 
 @media (max-width: 600px) {
@@ -231,217 +402,54 @@ span {
         height: 260px;
         background-size: cover;
         background-position: center;
-
-        .msg {
-            width: calc(100% - 24px);
-            height: auto;
-            min-height: 40px;
-            padding: 10px 12px;
-            margin-bottom: 10px;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: 6px;
-            text-align: center;
-            font-size: 0.75rem;
-        }
-
-        .msg p {
-            margin: 0;
-        }
-
-        .msg a {
-            margin-left: 0;
-        }
-    }
-}
-
-
-@media (max-width: 900px) {
-
-    .navbar {
-        height: auto;
-        flex-wrap: wrap;
-        padding: 8px 12px;
-        gap: 8px;
     }
 
-    .nav-search {
-        order: 1;
-        flex: 1 1 100%;
-        max-width: none;
-        margin: 5px 0 0;
-    }
-
-    .panel {
+    .msg {
+        width: calc(100% - 24px);
         height: auto;
         min-height: 40px;
-        flex-wrap: wrap;
-        justify-content: space-between;
-        padding: 8px 12px;
-        gap: 12px;
+        padding: 10px 12px;
+        margin-bottom: 10px;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        text-align: center;
+        font-size: 0.75rem;
     }
 
-    .options {
-        order: 1;
-        width: 100%;
-        display: flex;
-        flex-wrap: wrap;
-        gap: 12px;
+    .msg p {
+        margin: 0;
     }
 
-    .options p {
+    .msg a {
         margin-left: 0;
     }
 
     .shop {
         padding: 10px;
-        gap: 15px;
+        gap: 12px;
     }
 
     .box {
-        width: 45%;
+        width: calc(50% - 6px);
         height: auto;
+        padding: 12px 0;
+        margin-top: 0;
+    }
+
+    .box-content {
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .box-content h2 {
+        font-size: 1rem;
     }
 
     .image {
-        height: 280px;
+        height: 180px;
+        margin-top: 0.75rem;
+        margin-bottom: 0.75rem;
     }
-}
-
-/*hero-section*/
-.hero-section {
-    background-image: url('Pics/heroSec.jpg');
-    height: 400px;
-    background-size: cover;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    align-items: flex-end;
-}
-
-.msg {
-    background-color: white;
-    color: black;
-    height: 40px;
-    align-items: center;
-    justify-content: center;
-    display: flex;
-    font-size: 0.85rem;
-    width: 80%;
-    margin-bottom: 10px;
-}
-
-.msg a {
-    margin-left: 10px;
-    color: blue;
-}
-
-
-/*shop section*/
-.shop {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-evenly;
-    background-color: rgb(195, 235, 195);
-}
-
-.box {
-    /* border: 2px solid black; */
-    height: 500px;
-    width: 23%;
-    background-color: #f3f3f3;
-    padding: 20px 0px 15px;
-    margin-top: 15px;
-}
-
-.image {
-    height: 400px;
-    background-size: cover;
-    margin-top: 1rem;
-    margin-bottom: 1rem;
-}
-
-.box-content {
-    margin-left: 1rem;
-    margin-right: 1rem;
-}
-
-p {
-    margin-top: 10px;
-}
-
-.box-content p {
-    color: blue;
-}
-
-/*footer*/
-
-footer {
-    margin-top: 15px;
-}
-
-.p1 {
-    background-color: #818c8e;
-    color: white;
-    height: 50px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1rem;
-}
-
-.p2 {
-    height: 300px;
-    background-color: #37474a;
-    color: white;
-    display: flex;
-    justify-content: space-evenly;
-}
-
-ul {
-    margin-top: 10px;
-}
-
-.p2 a {
-    color: #dddddd;
-    display: block;
-    font-size: 0.85rem;
-    margin-top: 10px;
-}
-
-.p3 {
-    height: 70px;
-    background-color: #818c8e;
-    color: white;
-    border: 0.5px solid white;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.logo {
-    background-image: url(amzon.jpg);
-    background-size: cover;
-    height: 50px;
-    width: 100px;
-    border-radius: 50%;
-}
-
-.p4 {
-    height: 80px;
-    background-color: #283132;
-    color: white;
-}
-
-.pages {
-    font-size: 0.7rem;
-    text-align: center;
-    padding-top: 25px;
-}
-
-.copywrite {
-    padding-top: 2px;
-    font-size: 0.7rem;
-    text-align: center;
 }
