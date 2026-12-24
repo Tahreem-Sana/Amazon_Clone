@@ -481,4 +481,38 @@ ul {
     .p2 a {
         font-size: 0.78rem;
     }
+
+    .p3 {
+        height: 65px;
+    }
+
+    .p3 .logo {
+        width: 90px;
+        height: 45px;
+    }
+
+    .p4 {
+        height: auto;
+        padding-bottom: 12px;
+    }
+
+    .pages {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 14px;
+        padding: 16px 12px 8px;
+        line-height: 1.5;
+    }
+
+    .pages a {
+        white-space: nowrap;
+    }
+
+    .copywrite {
+        padding: 4px 10px 0;
+        font-size: 0.65rem;
+        line-height: 1.5;
+        text-align: center;
+    }
 }
