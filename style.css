@@ -255,11 +255,12 @@ ul {
 }
 
 .p3 .logo {
-    background-image: url('amzon.jpg');
-    background-size: cover;
-    height: 50px;
-    width: 100px;
-    border-radius: 50%;
+    background-image: url('Pics/Amazon_logo.jpg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 45px;
+    width: 90px;
 }
 
 .p4 {
